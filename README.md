@@ -64,7 +64,7 @@
 
 ### 📫 Connect With Me
 
-- 📧 Email: psp777323@gmail.com  
+- 📧 Email: hey.pratik88@gmail.com  
 - 💼 LinkedIn: https://www.linkedin.com/in/pratik-patil-b5121b3b7  
 
 ---

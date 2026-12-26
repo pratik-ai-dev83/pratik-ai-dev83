@@ -1,7 +1,7 @@
-<h1 align="center">Hi 👋, I'm Pratik</h1>
+<h1 align="center">Hi, I'm Pratik</h1>
 
 <p align="center">
-  🤖 AI Enthusiast | 💻 Python Developer | 🚀 Future AI Engineer
+  🤖 AI Enthusiast | 💻 Python Developer
 </p>
 
 <p align="center">
@@ -14,8 +14,7 @@
 
 - 🤖 Passionate about Artificial Intelligence & Machine Learning  
 - 💻 Love building projects using Python  
-- 🚀 Currently growing step by step in tech  
-- 🎯 Goal: Become a skilled AI Engineer  
+- 🚀 Currently growing step by step in tech    
 
 ---
 
@@ -24,23 +23,6 @@
 - 🔭 Building real-world Python & AI projects  
 - 🌱 Learning Machine Learning & Web Development  
 - 🧠 Improving problem-solving skills  
-
----
-
-### 🤝 Looking To
-
-- 👯 Collaborate on Open Source & AI projects  
-- 🤝 Learn from experienced developers  
-- 🚀 Work on impactful real-world ideas  
-
----
-
-### 💬 Ask Me About
-
-- Python 🐍 & AI basics 🤖  
-- Machine Learning fundamentals  
-- VS Code & developer tools  
-- Beginner coding guidance  
 
 ---
 
@@ -67,8 +49,4 @@
 - 📧 Email: hey.pratik88@gmail.com  
 - 💼 LinkedIn: https://www.linkedin.com/in/pratik-patil-b5121b3b7  
 
----
-
-### ⚡ Fun Fact
-
-- I enjoy debugging more than coding sometimes 😄
+--
